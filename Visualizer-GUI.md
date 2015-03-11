@@ -9,3 +9,5 @@ Multi-Line Graph will be centered vertically on the right side with possibly a f
 Threads will appear in a box along the bottom underneath the graph with a scroll bar. Checkboxes on the left of each will toggle threads from appearing on the graph.
 
 Above the graph will be CPU and process information including total CPU usage, etc.
+
+Graph will be XYTaskDataset with standard line graph on top
