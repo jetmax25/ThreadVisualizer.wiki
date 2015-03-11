@@ -10,3 +10,8 @@ Visualizer.showAllThreads
 Visualizer.deleteAllThreads
 Visualizer.startInfoDisplay(int timeInverval)
 visualizer.stopInfoDisplay
+
+visualizer.getLastSlice() //returns last overall activity slice
+visualizer.getLastSlice(long id) returns last slice for specified thread
+visualizer.getAllLastSlices() //returns array of last slices
+visualizer.getAllSlices() //returns every slice available
