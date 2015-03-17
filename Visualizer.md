@@ -1,18 +1,18 @@
 ### A static class that acts as intermediary between threads and visualization GUI
 
-##### +addThread(Thread th):void
+##### +addThread(Thread):void
 * call when a new thread is created. Gives visualizer reference to that thread
 
-##### +removeThreads(long id):void
+##### +removeThreads(long):void
 * removes reference to thread with id. Call when thread is destroyed
 
 ##### +removeThreads():void
 * removes all thread references 
 
-##### +getThread(long id):Thread th
+##### +getThread(long):Thread th
 * returns reference to thread with id
 
-##### +addSlice(ActivitySlice as)
+##### +addSlice(ActivitySlice)
 * stores the activity slice of a thread. Called upon thread methods
 
 ##### +printAll(Thread th):void
@@ -37,14 +37,14 @@
 ##### +stopActivityNotification():void
 * tells threads to stop recording activitySlices
 
-##### +stopActivityNotification(long id):void
+##### +stopActivityNotification(long):void
 * tells specific thread to stop recording activitySlices
 
-##### +isAcceptingThread(long id):boolean
+##### +isAcceptingThread(long):boolean
 * tells if the threads acitivity slices are currently being accepted 
 
 ##### +getActivity():ActivityThread
 * returns the last activity slice sent by any thread
 
-##### +getActivity(long id):ActivityThread
+##### +getActivity(long):ActivityThread
 * returns the last activity slice sent by a specific thread
