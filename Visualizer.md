@@ -15,7 +15,7 @@
 ##### +addSlice(ActivitySlice)
 * stores the activity slice of a thread. Called upon thread methods
 
-##### +printAll(Thread th):void
+##### +printAll(Thread):void
 * prints all activity slices to the console
 **ONLY FOR DEBUG MODE**
 
