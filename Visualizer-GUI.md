@@ -10,4 +10,6 @@ Threads will appear in a box along the bottom underneath the graph with a scroll
 
 Above the graph will be CPU and process information including total CPU usage, etc.
 
-Graph will be XYTaskDataset with standard line graph on top
+CPU/Memory chart will be a XYLineChart and will use XYSeriesCollection to store the data for the chart
+
+Critical Sections graph will be XYBarChart and will use XYTaskDataset to store the data for the chart
