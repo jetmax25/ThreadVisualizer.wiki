@@ -14,8 +14,11 @@
 -------------------------------------------------------------------------------------------------------------------
 Problems Solved for VisualGUI
 
--Used swing to create UI elements such as JFrame, buttons, checkboxes, etc. 
+-Used swing to create UI elements such as JFrame, buttons, checkboxes, etc.
+ 
 -Used third party library, JFreeChart, to implement all charts
+
 -Charts used so far are XYLineChart and XYBarChart
--Right now only random is being displayed on the chart. Displaying actual data in the charts is soon to come
+
+-Right now only random data is being displayed on the chart. Displaying actual data in the charts is soon to come
 
