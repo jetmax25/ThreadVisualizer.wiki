@@ -13,3 +13,7 @@ Above the graph will be CPU and process information including total CPU usage, e
 CPU/Memory chart will be a XYLineChart and will use XYSeriesCollection to store the data for the chart
 
 Critical Sections graph will be XYBarChart and will use XYTaskDataset to store the data for the chart
+
+
+To Do
+void method(ActivityThread thread){}
