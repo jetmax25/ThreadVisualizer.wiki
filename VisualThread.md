@@ -15,5 +15,5 @@ A Wrapper of the Thread class. All thread methods are overridden so that they re
 
 ###Class ObjectSizeFetcher: used to gather information about the threads size
 
-###+sizeOf(Object):long
+####+sizeOf(Object):long
  *gives the thread the size of itself
