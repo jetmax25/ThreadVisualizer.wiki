@@ -16,4 +16,4 @@ Critical Sections graph will be XYBarChart and will use XYTaskDataset to store t
 
 
 To Do
-void method(ActivityThread thread){}
+void method(ActivitySlice slice){}
