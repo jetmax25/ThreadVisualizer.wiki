@@ -1,4 +1,4 @@
-Welcome to the ThreadVisualizer wiki!
+_**********Welcome to the ThreadVisualizer wiki!**********_
 
 
 Midterm Report Document: https://docs.google.com/document/d/17cbedUZcXOYp41O48df34ffY1RYNytbFabLDpmEOmGI/edit?usp=sharing
