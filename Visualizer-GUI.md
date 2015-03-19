@@ -15,5 +15,21 @@ CPU/Memory chart will be a XYLineChart and will use XYSeriesCollection to store 
 Critical Sections graph will be XYBarChart and will use XYTaskDataset to store the data for the chart
 
 
-To Do
-void method(ActivitySlice slice){}
+_**Data We Still Need**_
+
+Critical Section Enter Time
+
+Critical Section Exit Time
+
+Thread Sleep Start Time
+
+Thread Sleep Stop Time
+
+Thread CPU Usage (in ActivitySlice)
+
+Thread Memory Usage (in ActivitySlice)
+
+
+Processor Information (String that returns cpu information [# of cpu cores, clock rate, cpu name]) 
+
+And whatever else seems appropriate to display to the user
