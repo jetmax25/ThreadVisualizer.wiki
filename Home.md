@@ -9,4 +9,5 @@ Download the jfreechart library at this link. The files you need are jfreechart-
 JFreeChart Download Link: http://sourceforge.net/projects/jfreechart/files/
 
 Also requires the SIGAR library: https://support.hyperic.com/display/SIGAR/Home
-add sigar.jar to the classpath under /lib/sigar/sigar.jar in the repository (includes the necessesary binaries as well)
+
+add sigar.jar to the classpath under /lib/sigar/sigar.jar - This is included in the repository (also includes the necessesary binaries to run)
