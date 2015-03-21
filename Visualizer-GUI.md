@@ -25,9 +25,9 @@ Thread Sleep Start Time
 
 Thread Sleep Stop Time
 
-Thread CPU Usage (in ActivitySlice)
+Thread CPU Usage (in SystemSlice)
 
-Thread Memory Usage (in ActivitySlice)
+Thread Memory Usage (in SystemSlice)
 
 
 Processor Information (String that returns cpu information [# of cpu cores, clock rate, cpu name]) 
